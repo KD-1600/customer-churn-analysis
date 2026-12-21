@@ -1,6 +1,6 @@
 # ============================================================
 # TELECOM CUSTOMER CHURN ANALYSIS
-# Author: Your Name
+# Author: kapil
 # ============================================================
 
 import os
